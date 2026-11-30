@@ -4,7 +4,7 @@ Work from my induction into the machine-learning group at IIT Gandhinagar.
 
 | | |
 |---|---|
-| [AlexNet paper review (PDF)](Paper_Review_ImageNet_Classification_with_Deep_Convolutional_Neural_Networks_(2012).pdf) | A review of *ImageNet Classification with Deep Convolutional Neural Networks* (Krizhevsky et al., 2012). Also on the blog: [AlexNet, reviewed](https://shreyansjain04.github.io/blog/2023/alexnet-paper-review/) |
+| [AlexNet paper review (PDF)](Paper_Review_ImageNet_Classification_with_Deep_Convolutional_Neural_Networks_%282012%29.pdf) | A review of *ImageNet Classification with Deep Convolutional Neural Networks* (Krizhevsky et al., 2012). Also on the blog: [AlexNet, reviewed](https://shreyansjain04.github.io/blog/2023/alexnet-paper-review/) |
 | [Model selection (PDF)](Model_Selection.pdf) | Notes on choosing and validating models |
 | [`unet.7z`](unet.7z) + [Colab notebook](https://colab.research.google.com/drive/1lXez1hTkB5zIaFgRdCMWmXS8Df6EFadS?usp=sharing) | A U-Net for image segmentation, built from scratch. Blog: [U-Net from scratch](https://shreyansjain04.github.io/blog/2023/unet-from-scratch/) |
 
